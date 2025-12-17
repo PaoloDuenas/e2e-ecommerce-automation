@@ -1,0 +1,9 @@
+{
+  "standardUser": "standard_user",
+  "lockedUser": "locked_out_user",
+  "password": "secret_sauce",
+  "products": [
+    { "name": "Sauce Labs Backpack", "price": "$29.99" },
+    { "name": "Sauce Labs Bike Light", "price": "$9.99" }
+  ]
+}
