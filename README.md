@@ -102,9 +102,9 @@ npx cypress run --spec "cypress/e2e/regression.cy.js"
 
 **Paolo** - [GitHub Profile](https://github.com/PaoloDuenas)
 
-## 📄 Licencia
+## Licencia
 
-Este proyecto está bajo la Licencia ISC.
+Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
 
 ---
 
