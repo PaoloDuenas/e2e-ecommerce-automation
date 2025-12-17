@@ -14,7 +14,7 @@ Este proyecto implementa una suite completa de pruebas automatizadas para [Sauce
 - **Custom Commands**: Comandos reutilizables de Cypress
 - **Data-Driven Testing**: Uso de fixtures para pruebas con múltiples datos
 
-## 🏗️ Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 e2e-ecommerce-automation/
